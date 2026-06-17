@@ -9,4 +9,4 @@
 | 100114 | Basic Electronics Engineering | 3 | [Open](05-Basic-Electronics-Engineering.md) |
 | 100115P | Swachha Bharat Mission | 1 | Activity-based, no written syllabus |
 
-⬅️ [Back to main index](../README.md)
+⬅️ [Back to main index](../index.md)

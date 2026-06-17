@@ -1,6 +1,6 @@
 # ☕ Object Oriented Programming using Java (105303)
 
-⬅️ [Back to Semester-3](README.md) | [🏠 Home](../README.md)
+⬅️ [Back to Semester-3](README.md) | [🏠 Home](../index.md)
 
 > 💡 **Why this subject?** OOP is how almost all real-world large software (Android apps, enterprise systems, games) is structured. Java forces you to learn it the disciplined way.
 

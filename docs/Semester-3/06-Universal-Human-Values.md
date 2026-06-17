@@ -1,6 +1,6 @@
 # 🤝 Universal Human Values (105306)
 
-⬅️ [Back to Semester-3](README.md) | [🏠 Home](../README.md)
+⬅️ [Back to Semester-3](README.md) | [🏠 Home](../index.md)
 
 > 💡 **Why this subject?** Tech skills get you the job; values + self-awareness keep you happy, ethical, and effective while doing it — especially as AI gives engineers more power than ever.
 

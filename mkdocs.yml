@@ -1,0 +1,78 @@
+site_name: CSE Notes
+site_description: B.Tech Computer Science & Engineering notes (Semester 1–3), made simple and exam-friendly.
+site_author: Pratap Kumar
+site_url: https://Pratapworld.github.io/CSE_Notes/
+repo_url: https://github.com/Pratapworld/CSE_Notes
+repo_name: Pratapworld/CSE_Notes
+
+theme:
+  name: material
+  icon:
+    logo: material/school
+  palette:
+    # Light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    # Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - Home: index.md
+  - Semester 1:
+      - Overview: Semester-1/README.md
+      - Engineering Physics: Semester-1/01-Engineering-Physics.md
+      - Engineering Mathematics – I: Semester-1/02-Engineering-Mathematics-1.md
+      - Programming for Problem Solving (C): Semester-1/03-Programming-for-Problem-Solving.md
+      - IT Workshop: Semester-1/04-IT-Workshop.md
+      - Basic Electronics Engineering: Semester-1/05-Basic-Electronics-Engineering.md
+  - Semester 2:
+      - Overview: Semester-2/README.md
+      - Engineering Chemistry: Semester-2/01-Engineering-Chemistry.md
+      - Engineering Mathematics – II: Semester-2/02-Engineering-Mathematics-2.md
+      - Communicative English: Semester-2/03-Communicative-English.md
+      - Python Programming: Semester-2/04-Python-Programming.md
+      - Introduction to Web Design: Semester-2/05-Introduction-to-Web-Design.md
+  - Semester 3:
+      - Overview: Semester-3/README.md
+      - Digital Electronics: Semester-3/01-Digital-Electronics.md
+      - Data Structures & Algorithms: Semester-3/02-Data-Structures-and-Algorithms.md
+      - OOP using Java: Semester-3/03-OOP-using-Java.md
+      - Discrete Mathematics & Graph Theory: Semester-3/04-Discrete-Mathematics-and-Graph-Theory.md
+      - Operating Systems: Semester-3/05-Operating-Systems.md
+      - Universal Human Values: Semester-3/06-Universal-Human-Values.md

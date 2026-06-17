@@ -1,6 +1,6 @@
 # 🐍 Python Programming (100218)
 
-⬅️ [Back to Semester-2](README.md) | [🏠 Home](../README.md)
+⬅️ [Back to Semester-2](README.md) | [🏠 Home](../index.md)
 
 > 💡 **Why this subject?** Python is the easiest language to *think in* — perfect for quickly turning logic into working code before you tackle Java/DSA in Semester 3.
 

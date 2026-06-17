@@ -1,6 +1,6 @@
 # 📐 Engineering Mathematics – I (100102)
 
-⬅️ [Back to Semester-1](README.md) | [🏠 Home](../README.md)
+⬅️ [Back to Semester-1](README.md) | [🏠 Home](../index.md)
 
 > 💡 **Why this subject?** Linear algebra + calculus = the math engine behind machine learning, computer graphics, and algorithm analysis you'll see later in CSE.
 

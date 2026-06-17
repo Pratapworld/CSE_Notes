@@ -1,6 +1,6 @@
 # 🗂️ Data Structures & Algorithms (105302)
 
-⬅️ [Back to Semester-3](README.md) | [🏠 Home](../README.md)
+⬅️ [Back to Semester-3](README.md) | [🏠 Home](../index.md)
 
 > 💡 **Why this subject?** This is the single most important subject for coding interviews and writing efficient software. Master this, and you can build/debug almost anything.
 

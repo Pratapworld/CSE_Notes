@@ -1,6 +1,6 @@
 # 📐 Engineering Mathematics – II (100202)
 
-⬅️ [Back to Semester-2](README.md) | [🏠 Home](../README.md)
+⬅️ [Back to Semester-2](README.md) | [🏠 Home](../index.md)
 
 > 💡 **Why this subject?** Laplace & Fourier transforms are exactly what signal processing, image compression, and control systems are built on.
 

@@ -1,6 +1,6 @@
 # 🖥️ Operating Systems (105305)
 
-⬅️ [Back to Semester-3](README.md) | [🏠 Home](../README.md)
+⬅️ [Back to Semester-3](README.md) | [🏠 Home](../index.md)
 
 > 💡 **Why this subject?** Everything you run — your IDE, browser, every app — is managed by the OS. Understanding this explains *why* your laptop slows down, freezes, or crashes.
 

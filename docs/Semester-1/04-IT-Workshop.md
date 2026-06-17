@@ -1,6 +1,6 @@
 # 🛠️ IT Workshop (100113)
 
-⬅️ [Back to Semester-1](README.md) | [🏠 Home](../README.md)
+⬅️ [Back to Semester-1](README.md) | [🏠 Home](../index.md)
 
 > 💡 **Why this subject?** Pure hands-on skills — assembling a PC, using Linux, and mastering MS Office/LaTeX are skills you'll use your entire career, not just for exams.
 

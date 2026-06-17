@@ -12,4 +12,4 @@
 | 105301P/302P/303P/305P | Labs | 1 each | See respective subject notes (lab section) |
 | 105308 | Internship-I | 2 | 2-week industry/institute internship + report |
 
-⬅️ [Back to main index](../README.md)
+⬅️ [Back to main index](../index.md)

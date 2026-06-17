@@ -1,6 +1,6 @@
 # 🧪 Engineering Chemistry (100215)
 
-⬅️ [Back to Semester-2](README.md) | [🏠 Home](../README.md)
+⬅️ [Back to Semester-2](README.md) | [🏠 Home](../index.md)
 
 > 💡 **Why this subject?** Materials, batteries, corrosion-proofing, and plastics — chemistry decides what your hardware is physically made of and how long it survives.
 

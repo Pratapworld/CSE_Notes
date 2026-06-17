@@ -1,6 +1,6 @@
 # 🧮 Discrete Mathematics and Graph Theory (105304)
 
-⬅️ [Back to Semester-3](README.md) | [🏠 Home](../README.md)
+⬅️ [Back to Semester-3](README.md) | [🏠 Home](../index.md)
 
 > 💡 **Why this subject?** This is the math behind algorithm correctness proofs, database design, cryptography, and the Graph unit directly powers your DSA Graph topics.
 

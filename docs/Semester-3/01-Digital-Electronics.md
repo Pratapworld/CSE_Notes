@@ -1,6 +1,6 @@
 # 🔌 Digital Electronics (105301)
 
-⬅️ [Back to Semester-3](README.md) | [🏠 Home](../README.md)
+⬅️ [Back to Semester-3](README.md) | [🏠 Home](../index.md)
 
 > 💡 **Why this subject?** Every CPU, every chip, every "0 and 1" you'll ever code on is built from the gates, flip-flops, and memory circuits you learn here.
 

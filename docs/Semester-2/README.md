@@ -9,4 +9,4 @@
 | 100219 | Introduction to Web Design | 3 | [Open](05-Introduction-to-Web-Design.md) |
 | 100220P | Sports/Yoga/NCC/NSS | 1 | Activity-based, no written syllabus |
 
-⬅️ [Back to main index](../README.md)
+⬅️ [Back to main index](../index.md)

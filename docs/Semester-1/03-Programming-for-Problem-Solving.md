@@ -1,6 +1,6 @@
 # 💻 Programming for Problem Solving — C (100111)
 
-⬅️ [Back to Semester-1](README.md) | [🏠 Home](../README.md)
+⬅️ [Back to Semester-1](README.md) | [🏠 Home](../index.md)
 
 > 💡 **Why this subject?** C is the "mother language" — once you know pointers, memory, and functions here, Java, Python, and DSA (Sem 3) become much easier.
 

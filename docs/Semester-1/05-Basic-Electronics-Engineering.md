@@ -1,6 +1,6 @@
 # ⚡ Basic Electronics Engineering (100114)
 
-⬅️ [Back to Semester-1](README.md) | [🏠 Home](../README.md)
+⬅️ [Back to Semester-1](README.md) | [🏠 Home](../index.md)
 
 > ℹ️ **Note:** The detailed unit-wise syllabus PDF for this subject wasn't in the uploaded documents — these notes cover the **standard topics** taught in every "Basic Electronics Engineering" course for CSE. Replace/extend this file once you get your official unit breakdown from your department.
 

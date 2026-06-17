@@ -1,6 +1,6 @@
 # 🔬 Engineering Physics (100110)
 
-⬅️ [Back to Semester-1](README.md) | [🏠 Home](../README.md)
+⬅️ [Back to Semester-1](README.md) | [🏠 Home](../index.md)
 
 > 💡 **Why this subject?** Physics explains *why* electronics, semiconductors, lasers, and signals work the way they do — the foundation under every CSE hardware topic you'll meet later.
 

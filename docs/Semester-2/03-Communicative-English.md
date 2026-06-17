@@ -1,6 +1,6 @@
 # 🗣️ Communicative English (100216)
 
-⬅️ [Back to Semester-2](README.md) | [🏠 Home](../README.md)
+⬅️ [Back to Semester-2](README.md) | [🏠 Home](../index.md)
 
 > 💡 **Why this subject?** As a future engineer, your code is only as useful as your ability to explain it — in reports, emails, interviews, and presentations.
 

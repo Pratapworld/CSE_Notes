@@ -1,6 +1,6 @@
 # 🌐 Introduction to Web Design (100219)
 
-⬅️ [Back to Semester-2](README.md) | [🏠 Home](../README.md)
+⬅️ [Back to Semester-2](README.md) | [🏠 Home](../index.md)
 
 > 💡 **Why this subject?** HTML + CSS + JavaScript is the trio behind every website — and this is your first real taste of full front-end development.
 
